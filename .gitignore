@@ -1,0 +1,37 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*API Keys*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Install-time downloads and staging
+.staging/
+.downloads/
+downloads/
+upstream/
+vendor/
+third_party/
+tmp/
+
+# Logs and generated state
+*.log
+*.tmp
+*.bak
+install-state.json
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Language caches
+__pycache__/
+*.py[cod]
+node_modules/

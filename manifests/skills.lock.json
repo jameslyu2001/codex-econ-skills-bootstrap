@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "content_policy": {
+    "third_party_install_mode": "fetch-at-install-time",
+    "vendor_third_party_content": false,
+    "pin_full_commits": true,
+    "overlays_are_original": true
+  },
+  "upstreams": {
+    "clo-author": {
+      "repository": "https://github.com/hugosantanna/clo-author.git",
+      "commit": "d36c408458b0135d2ebf16072da6b0d54864f6fb",
+      "license_spdx": "NOASSERTION",
+      "license_status": "unverified"
+    },
+    "MixtapeTools": {
+      "repository": "https://github.com/scunning1975/MixtapeTools.git",
+      "commit": "70634550c086e16abbdc1e65057a17d40852044d",
+      "license_spdx": "NOASSERTION",
+      "license_status": "unverified"
+    },
+    "claudeblattman": {
+      "repository": "https://github.com/chrisblattman/claudeblattman.git",
+      "commit": "12e14d42d5c8af6383019ac27ef91e898e812fc2",
+      "license_spdx": "MIT",
+      "license_status": "verified"
+    },
+    "academic-research-skills": {
+      "repository": "https://github.com/Imbad0202/academic-research-skills.git",
+      "commit": "7ef93e0cb52b93f9909e163aad912255d4471850",
+      "license_spdx": "CC-BY-NC-4.0",
+      "license_status": "verified"
+    },
+    "template_README": {
+      "repository": "https://github.com/social-science-data-editors/template_README.git",
+      "commit": "698bde9e35df8f2661441008fc2572ab8202daca",
+      "license_spdx": "CC-BY-NC-4.0",
+      "license_status": "verified"
+    },
+    "autoresearch": {
+      "repository": "https://github.com/karpathy/autoresearch.git",
+      "commit": "228791fb499afffb54b46200aca536f79142f117",
+      "license_spdx": "NOASSERTION",
+      "license_status": "unverified"
+    },
+    "ClaudeCodeTools": {
+      "repository": "https://github.com/aspi6246/ClaudeCodeTools.git",
+      "commit": "8d1b9f8dd81e7b453b1e9ab5bf57aa608cb7e671",
+      "license_spdx": "NOASSERTION",
+      "license_status": "unverified"
+    }
+  },
+  "skills": [
+    { "name": "clo-analyze", "upstream": "clo-author", "source_path": ".claude/skills/analyze", "install_mode": "upstream-fetch" },
+    { "name": "clo-careful", "upstream": "clo-author", "source_path": ".claude/skills/careful", "install_mode": "upstream-fetch" },
+    { "name": "clo-checkpoint", "upstream": "clo-author", "source_path": ".claude/skills/checkpoint", "install_mode": "upstream-fetch" },
+    { "name": "clo-dashboard", "upstream": "clo-author", "source_path": ".claude/skills/dashboard", "install_mode": "upstream-fetch" },
+    { "name": "clo-discover", "upstream": "clo-author", "source_path": ".claude/skills/discover", "install_mode": "upstream-fetch" },
+    { "name": "clo-freeze", "upstream": "clo-author", "source_path": ".claude/skills/freeze", "install_mode": "upstream-fetch" },
+    { "name": "clo-new-project", "upstream": "clo-author", "source_path": ".claude/skills/new-project", "install_mode": "upstream-fetch" },
+    { "name": "clo-review", "upstream": "clo-author", "source_path": ".claude/skills/review", "install_mode": "upstream-fetch" },
+    { "name": "clo-revise", "upstream": "clo-author", "source_path": ".claude/skills/revise", "install_mode": "upstream-fetch" },
+    { "name": "clo-strategize", "upstream": "clo-author", "source_path": ".claude/skills/strategize", "install_mode": "upstream-fetch" },
+    { "name": "clo-submit", "upstream": "clo-author", "source_path": ".claude/skills/submit", "install_mode": "upstream-fetch" },
+    { "name": "clo-talk", "upstream": "clo-author", "source_path": ".claude/skills/talk", "install_mode": "upstream-fetch" },
+    { "name": "clo-tools", "upstream": "clo-author", "source_path": ".claude/skills/tools", "install_mode": "upstream-fetch" },
+    { "name": "clo-write", "upstream": "clo-author", "source_path": ".claude/skills/write", "install_mode": "upstream-fetch" },
+
+    { "name": "mixtape-beautiful-deck", "upstream": "MixtapeTools", "source_path": ".claude/skills/beautiful_deck", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-bibcheck", "upstream": "MixtapeTools", "source_path": ".claude/skills/bibcheck", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-blindspot", "upstream": "MixtapeTools", "source_path": ".claude/skills/blindspot", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-compiledeck", "upstream": "MixtapeTools", "source_path": ".claude/skills/compiledeck", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-gtd", "upstream": "MixtapeTools", "source_path": "gtd", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-newbook", "upstream": "MixtapeTools", "source_path": ".claude/skills/newbook", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-newproject", "upstream": "MixtapeTools", "source_path": ".claude/skills/newproject", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-referee2", "upstream": "MixtapeTools", "source_path": ".claude/skills/referee2", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-research-workflow", "upstream": "MixtapeTools", "source_path": "README.md", "install_mode": "original-overlay", "overlay_path": "overlays/mixtape-research-workflow", "reference_files": [{ "source_path": "README.md", "target_path": "references/README.md" }] },
+    { "name": "mixtape-split-pdf", "upstream": "MixtapeTools", "source_path": ".claude/skills/split-pdf", "install_mode": "upstream-fetch" },
+    { "name": "mixtape-tikz", "upstream": "MixtapeTools", "source_path": ".claude/skills/tikz", "install_mode": "upstream-fetch" },
+
+    { "name": "blattman-academic-workflow", "upstream": "claudeblattman", "source_path": "README.md", "install_mode": "original-overlay", "overlay_path": "overlays/blattman-academic-workflow", "reference_files": [{ "source_path": "README.md", "target_path": "references/README.md" }] },
+    { "name": "blattman-ask-agents", "upstream": "claudeblattman", "source_path": "codex-starter/skills/ask-agents", "install_mode": "upstream-fetch" },
+    { "name": "blattman-council", "upstream": "claudeblattman", "source_path": "plugins/starter-kit/skills/council", "install_mode": "upstream-fetch" },
+    { "name": "blattman-done", "upstream": "claudeblattman", "source_path": "codex-starter/skills/done", "install_mode": "upstream-fetch" },
+    { "name": "blattman-prompt", "upstream": "claudeblattman", "source_path": "codex-starter/skills/prompt", "install_mode": "upstream-fetch" },
+    { "name": "blattman-review-plan", "upstream": "claudeblattman", "source_path": "codex-starter/skills/review-plan", "install_mode": "upstream-fetch" },
+
+    { "name": "ars-academic-paper", "upstream": "academic-research-skills", "source_path": "academic-paper", "install_mode": "upstream-fetch" },
+    { "name": "ars-academic-pipeline", "upstream": "academic-research-skills", "source_path": "academic-pipeline", "install_mode": "upstream-fetch" },
+    { "name": "ars-deep-research", "upstream": "academic-research-skills", "source_path": "deep-research", "install_mode": "upstream-fetch" },
+    { "name": "ars-paper-reviewer", "upstream": "academic-research-skills", "source_path": "academic-paper-reviewer", "install_mode": "upstream-fetch" },
+
+    { "name": "aea-replication-readme", "upstream": "template_README", "source_path": "template-README.md", "install_mode": "original-overlay", "overlay_path": "overlays/aea-replication-readme", "reference_files": [{ "source_path": "template-README.md", "target_path": "references/template-README.md" }] },
+    { "name": "autoresearch-program", "upstream": "autoresearch", "source_path": "program.md", "install_mode": "original-overlay", "overlay_path": "overlays/autoresearch-program", "reference_files": [{ "source_path": "README.md", "target_path": "references/README.md" }, { "source_path": "program.md", "target_path": "references/program.md" }] },
+    { "name": "the-editor-review", "upstream": "ClaudeCodeTools", "source_path": "Personas/the_editor_persona.md", "install_mode": "original-overlay", "overlay_path": "overlays/the-editor-review", "reference_files": [{ "source_path": "README.md", "target_path": "references/README.md" }, { "source_path": "Personas/the_editor_persona.md", "target_path": "references/the_editor_persona.md" }] }
+  ]
+}
